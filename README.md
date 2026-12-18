@@ -30,6 +30,12 @@ I am a Business Information Systems graduate from Modern Academy (2026), interes
 - Expenses by Region.
 - Tools: Power BI, Excel.
 
+### 4. [Uber Rides Analytics](Uber-Analytics/)
+- Analysis of 150,000 ride-booking records from 2025.
+- Booking status, revenue, ride distance, vehicle type, ratings, and cancellation reasons.
+- Data quality review and Power Query preparation in progress.
+- Planned Power BI analysis of booking trends, revenue, vehicles, and locations.
+
 ## Technical Skills
 - Power BI
 - Microsoft Excel
