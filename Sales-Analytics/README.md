@@ -6,6 +6,8 @@ An interactive sales analytics dashboard built to monitor sales performance, pro
 ## Dashboard Preview
 ![Sales Analytics Dashboard Preview](dashboard-preview.svg)
 
+*Note: This is an illustrative recreation of the dashboard layout, not an original Power BI screenshot. The original .pbix file is not currently included.*
+
 ## Key Performance Indicators
 - Total Sales
 - Total Profit
