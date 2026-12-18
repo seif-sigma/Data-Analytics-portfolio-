@@ -3,6 +3,9 @@
 ## Project Overview
 An interactive sales analytics dashboard built to monitor sales performance, profitability, order volume, and product performance.
 
+## Dashboard Preview
+![Sales Analytics Dashboard Preview](dashboard-preview.svg)
+
 ## Key Performance Indicators
 - Total Sales
 - Total Profit
@@ -17,6 +20,7 @@ An interactive sales analytics dashboard built to monitor sales performance, pro
 - Top 10 Products by Sales.
 - Bottom 10 Products by Sales.
 - Profit Margin analysis.
+- Inventory and store analysis.
 
 ## Filters
 - Product Category
@@ -28,6 +32,3 @@ An interactive sales analytics dashboard built to monitor sales performance, pro
 
 ## Project Status
 The dashboard has been completed. The original Power BI file (.pbix) is not currently included in this repository.
-
-## Preview
-Dashboard screenshots will be added here.
