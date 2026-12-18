@@ -1,18 +1,25 @@
-# Seif Magdy | Professional Portfolio
+# Seif Magdy | Data Analytics Portfolio
 
-Welcome to my professional portfolio, covering two complementary career paths.
+Welcome to my Data Analytics portfolio, featuring projects and practical work using Power BI, Excel, SQL, and Python.
 
-## Portfolio Sections
+## Projects
 
-### 1. [Data Analytics Portfolio](./)
-Projects and practice in Power BI, Excel, SQL, and Python, including Sales, HR, Finance, and Uber analytics.
+- [Sales Analytics](Sales-Analytics/)
+- [HR Analytics](HR-Analytics/)
+- [Finance Analytics](Finance-Analytics/)
+- [Uber Analytics](Uber-Analytics/)
 
-### 2. [Sales & Retail Operations Portfolio](Sales-Retail-Operations-Portfolio/)
-Hands-on experience in retail sales, customer service, team supervision, store operations, inventory follow-up, and marketing support.
+## About Me
 
-## Professional Background
+Business Information Systems graduate from Modern Academy (2026), building practical skills in data analysis, data preparation, reporting, and dashboard development.
 
-Business Information Systems graduate from Modern Academy (2026), with practical retail experience at Hassan Abo Youssef Watches & Wallets.
+## Tools & Skills
+
+- Power BI
+- Microsoft Excel
+- SQL
+- Python
+- Power Query
 
 ## Contact
 
@@ -21,4 +28,4 @@ Location: Giza, Egypt
 
 ---
 
-*Project descriptions and experience are presented accurately. No confidential employer or customer information is published.*
+*Project materials are presented accurately. Dashboard previews are illustrative where original Power BI screenshots or files are not included.*
